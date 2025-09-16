@@ -40,6 +40,6 @@ assets/25e345cb-7472-4b64-b734-a1e835c6de9e)
 ![PXL_20250617_121804937](https://github.com/user-attachments/assets/c80e6cb2-ffff-4abc-aa89-04ba2f289c60)
 ssets/817cb4cc-8e41-4c28-a56c-72456753f708)
 nts/assets/cc3f64a9-faf8-419a-b8c8-7abd6133dfa1)
-https://photos.google.com/photo/AF1QipM2XxRfq-R2DrrUHAu53WG-GLSN_tjwq1Uf20j9
--attachments/assets/bf177c9f-9b98-4b16-b654-ac3ad780edab)
-https://photos.google.com/photo/AF1QipMjaJ2kmMoAL3bNBKi0zE8d8PiFnJnKr3CRq-Qa
+![PXL_20250215_180048527](https://github.com/user-attachments/assets/1e8c6906-2879-4f2a-a52c-2fbb5fb53237)
+
+![PXL_20250215_180048527](https://github.com/user-attachments/assets/0a9dbcf1-b752-492d-9acb-d5c0b89779c7)
