@@ -42,4 +42,4 @@ ssets/817cb4cc-8e41-4c28-a56c-72456753f708)
 nts/assets/cc3f64a9-faf8-419a-b8c8-7abd6133dfa1)
 ![PXL_20250215_180048527](https://github.com/user-attachments/assets/1e8c6906-2879-4f2a-a52c-2fbb5fb53237)
 
-![PXL_20250215_180048527](https://github.com/user-attachments/assets/0a9dbcf1-b752-492d-9acb-d5c0b89779c7)
+
