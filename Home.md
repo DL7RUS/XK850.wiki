@@ -2,12 +2,9 @@ Welcome to the XK850-GB853 wiki!
 
 
 
-![PXL_20250513_124736472](https://github.com/user-attachments/assets/c5e11468-4710-4070-b631-3dc31ee79394)
-![PXL_20250513_124747093 MP](https://github.com/user-attachments/assets/bb75eba5-5178-4ea1-9b50-210d889f0526)
+
 ![PXL_20250513_124819750](https://github.com/user-attachments/assets/c3cca40b-b7a7-425e-8746-9503d8a3c2eb)
-![PXL_20250513_124753358](https://github.com/user-attachments/assets/7d330b20-2f30-4e27-90ed-851cb3d98e91)
-![PXL_20250513_124800088 MP](https://github.com/user-attachments/assets/22271115-2cf4-434f-8d61-29ce953c41e1)
-![PXL_20250513_124845655 MP](https://github.com/user-attachments/assets/2df5e65f-7b4b-4ea5-b1fb-93b775ac69cb)
+
 ![PXL_20250428_143538032](https://github.com/user-attachments/assets/78fa65be-8d76-42c5-b131-2d62e5cf1eba)
 ![PXL_20250513_124853251 MP](https://github.com/user-attachments/assets/c9fec290-3541-4a8c-9a66-e11942a1e6e9)
 ![PXL_20250329_212254704](https://github.com/user-attachments/assets/7c69de63-e652-461d-9474-b35d70b639f1)
