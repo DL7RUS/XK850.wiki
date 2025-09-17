@@ -1,11 +1,7 @@
 Welcome to the XK850-GB853 wiki!
 
-Filtervarianten zum Transceiver
 
-Rohde und Schwarz Tranceiver
-![PXL_20250428_145650132](https://github.com/user-attachments/assets/945f79fa-3927-4903-808c-9750b3872136)
-![PXL_20250428_145317649](https://github.com/user-attachments/assets/2696bca0-f708-4d56-bc05-3931900da07a)
-![PXL_20250428_143451768](https://github.com/user-attachments/assets/1f9b4d9a-2934-4c52-9e5b-35a73f237e8e)
+
 ![PXL_20250513_124736472](https://github.com/user-attachments/assets/c5e11468-4710-4070-b631-3dc31ee79394)
 ![PXL_20250513_124747093 MP](https://github.com/user-attachments/assets/bb75eba5-5178-4ea1-9b50-210d889f0526)
 ![PXL_20250513_124819750](https://github.com/user-attachments/assets/c3cca40b-b7a7-425e-8746-9503d8a3c2eb)
