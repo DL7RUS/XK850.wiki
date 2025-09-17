@@ -2,18 +2,5 @@
 
 
 
-![PXL_20250513_124853251 MP](https://github.com/user-attachments/assets/c9fec290-3541-4a8c-9a66-e11942a1e6e9)
 
-![PXL_20250909_102630155](https://github.com/user-attachments/assets/1a860246-aab7-42f8-adcf-d6800fae8da5)
-
-![PXL_20250909_102642469](https://github.com/user-attachments/assets/dd4886b9-6872-4661-b11d-bb409135d178)
-
-![PXL_20250428_143529091 MP](https://github.com/user-attachments/assets/aaeb3b6f-7626-4a12-ac4f-bb0372a2e8fe)
-
-![PXL_20250909_102648545](https://github.com/user-attachments/assets/cc53471c-3e4b-4575-808e-a39f04f22f19)
-
-![PXL_20250617_121804937](https://github.com/user-attachments/assets/c80e6cb2-ffff-4abc-aa89-04ba2f289c60)
-
-![PXL_20250215_180048527](https://github.com/user-attachments/assets/1e8c6906-2879-4f2a-a52c-2fbb5fb53237)
-
-
+![Screenshot 2025-09-17 113010](https://github.com/user-attachments/assets/b580dd60-399d-486a-a081-a2f63ee9481c)
