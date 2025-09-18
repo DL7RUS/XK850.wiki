@@ -5,11 +5,6 @@
 ![1](https://github.com/user-attachments/assets/da9dfe82-f6f5-4e97-9171-d63aca71edab)
 ![2](https://github.com/user-attachments/assets/a2f4db7c-6e28-4445-a0fc-c61b583617fe)
 ![3](https://github.com/user-attachments/assets/5fc36d9a-e62c-4a21-81ce-e49c32bf65c7)
-![Netzteiladapter](https://github.com/user-attachments/assets/55166c22-6af8-4082-b11c-ef974023a5d1)
-Netzteiladapter
-Kaltgerätebuchse - Netzfilter-Meanwell LRS350 - XLR30
-==============================================================
-![ext](https://github.com/user-attachments/assets/b985399f-1a81-4bb9-b7ba-38557e9fe003)
-Extender, sehr hilfreich ...
-![1](https://github.com/user-attachments/assets/c4614d97-41cb-405d-9ca8-4afac06edd99)
-... Fehler gefunden, behoben, funktioniert !
+![N](https://github.com/user-attachments/assets/55166c22-6af8-4082-b11c-ef974023a5d1)
+![e](https://github.com/user-attachments/assets/b985399f-1a81-4bb9-b7ba-38557e9fe003)
+![k](https://github.com/user-attachments/assets/c4614d97-41cb-405d-9ca8-4afac06edd99)
