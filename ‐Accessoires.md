@@ -3,7 +3,8 @@
 
 ![N](https://github.com/user-attachments/assets/55166c22-6af8-4082-b11c-ef974023a5d1)
 
-![PXL_20251011_184218128](https://github.com/user-attachments/assets/ddbb4639-8400-429e-aa18-29a6828914c4)
+![PXL_20251010_164320305](https://github.com/user-attachments/assets/9fe2af9b-e4dd-4dce-8277-70f8f18ec2f9)
+
 
 ![e](https://github.com/user-attachments/assets/b985399f-1a81-4bb9-b7ba-38557e9fe003)
 
