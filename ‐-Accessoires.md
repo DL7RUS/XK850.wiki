@@ -30,4 +30,6 @@ USB Front Adapter
 ![filter 2](https://github.com/user-attachments/assets/7358ed39-13c5-4c05-9e8c-6fc47eb962f6)
 ![filter 1](https://github.com/user-attachments/assets/6e263831-d685-46b7-8092-2697afd562ab)
 
+![Versorgung Stecker](https://github.com/user-attachments/assets/75c45c5b-eeb0-4298-a7e2-27c0ccdf80fd)
+Versorgung Stecker XT60
 
