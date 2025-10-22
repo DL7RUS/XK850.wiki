@@ -25,7 +25,7 @@ Extender in der Praxis Receiver/Exiter
 
 ![USB Front Adapter](https://github.com/user-attachments/assets/e4569959-6208-428e-b1ed-f433f9e27cd0)
 USB Front Adapter
-<img width="1200" height="793" alt="unnamed" src="https://github.com/user-attachments/assets/5e82b331-5980-4745-b71c-1f14d57ab922" />
+![USB Front Adapter bedrahtet](https://github.com/user-attachments/assets/5e82b331-5980-4745-b71c-1f14d57ab922)
 USB Front Adapter bedrahtet
 
 ![filter 3](https://github.com/user-attachments/assets/ba9f9cb9-9752-4140-9007-e58ae21f2b02)
