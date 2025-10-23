@@ -6,7 +6,8 @@ Bediengeräte
 ![3](https://github.com/user-attachments/assets/5fc36d9a-e62c-4a21-81ce-e49c32bf65c7)
 ATU Stecker
 
-Das verwendete Netzteil ist ein Mean Well LRS-350-24
+Das verwendete Netzteil ist ein Mean Well LRS-350-2
+
 Wilhelm,DL6DCA,ist auf mein Wunsch eingegangen und hat es getestet, hier sein Bericht
 https://www.darc.de/fileadmin/filemounts/distrikte/o/ortsverbaende/38/Downloads/Mean_Well_LRS-350-24_Schaltnetzteil____72_.pdf
 
