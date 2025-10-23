@@ -1,13 +1,11 @@
+
+**ca. Ausschreibungstext der VEBEG**
+
 Leichtmetall-Kabine in Sandwich-Bauweise Zeppelin-Metallwerke
-
 Außen-/Innenmaße (L x B x H) 2.900/2.760 x 2.050/1.910 x 1.825/1.660 mm, mit Hecktür,
-
 1 Funkgerätesatz 150 W R&S,
-
 1 HF-Multimodemeinschub TST Echotel ETM 1810,
-
 1 Impulsgenerator (Fehler-Korrektursystem) Siemens FEC-1001
-
    sowie Teilen einer Einbauausstattung für Schreibfunkgerät.
 
 
