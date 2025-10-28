@@ -40,3 +40,6 @@ USB Front Adapter bedrahtet
 ![Versorgung Stecker](https://github.com/user-attachments/assets/75c45c5b-eeb0-4298-a7e2-27c0ccdf80fd)
 Versorgung Stecker XT60
 
+
+![CMS42Y](https://github.com/user-attachments/assets/973207bf-04d7-4941-af17-feef819559f0)
+
