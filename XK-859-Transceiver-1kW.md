@@ -23,4 +23,5 @@
 ![PXL_20250220_111325961](https://github.com/user-attachments/assets/39dc49d5-7ab0-4044-9460-89f444a66c8b)
 
 ![FK859](https://github.com/user-attachments/assets/a74bba4a-1511-4456-9bc7-3bdf68902178)
+![Zeppelin innen](https://github.com/user-attachments/assets/04de9128-a14e-4b44-acdc-8c4537d6cbbe)
 
