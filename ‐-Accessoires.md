@@ -32,7 +32,8 @@ Extender in der Praxis Receiver/Exiter
 USB Front Adapter
 ![USB Front Adapter bedrahtet](https://github.com/user-attachments/assets/5e82b331-5980-4745-b71c-1f14d57ab922)
 USB Front Adapter bedrahtet
-
+![USB Front Adapter bedrahtet, fertig aufgebaut](https://github.com/user-attachments/assets/8add671f-1e1e-4e51-a146-b063c87cfd62)
+USB Front Adapter bedrahtet, fertig aufgebaut
 ![filter 3](https://github.com/user-attachments/assets/ba9f9cb9-9752-4140-9007-e58ae21f2b02)
 ![filter 2](https://github.com/user-attachments/assets/7358ed39-13c5-4c05-9e8c-6fc47eb962f6)
 ![filter 1](https://github.com/user-attachments/assets/6e263831-d685-46b7-8092-2697afd562ab)
@@ -42,4 +43,5 @@ Versorgung Stecker XT60
 
 
 ![CMS42Y](https://github.com/user-attachments/assets/973207bf-04d7-4941-af17-feef819559f0)
+
 
