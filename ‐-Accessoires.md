@@ -47,4 +47,12 @@ Versorgung Stecker XT60
 
 ![CMS42Y](https://github.com/user-attachments/assets/973207bf-04d7-4941-af17-feef819559f0)
 
+![WhatsApp Image 2025-08-27 at 14 37 35](https://github.com/user-attachments/assets/8f0bf64c-afeb-42f3-8d42-6f7472c5318c)
+
+![WhatsApp Image 2025-08-27 at 14 37 34 (2)](https://github.com/user-attachments/assets/0b674f7c-1e31-4a7b-8a15-415281a59aee)
+
+![WhatsApp Image 2025-08-27 at 14 37 34 (1)](https://github.com/user-attachments/assets/9731c61a-bd7b-4629-aace-88c01e950ccd)
+
+![WhatsApp Image 2025-08-27 at 14 37 34](https://github.com/user-attachments/assets/0359b8d1-8bc6-4b36-b6a0-5abcca18a1dd)
+
 
