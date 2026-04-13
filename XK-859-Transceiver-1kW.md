@@ -27,3 +27,8 @@
 ![FK859](https://github.com/user-attachments/assets/a74bba4a-1511-4456-9bc7-3bdf68902178)
 ![Zeppelin innen](https://github.com/user-attachments/assets/04de9128-a14e-4b44-acdc-8c4537d6cbbe)
 
+![PXL_20260413_160450469](https://github.com/user-attachments/assets/75eccfde-c947-4050-9775-bc4d6b6960e4)
+
+![PXL_20260413_160508355](https://github.com/user-attachments/assets/425a1cd2-f350-4fa9-9556-02b7626af0f0)
+
+![PXL_20260329_102009798](https://github.com/user-attachments/assets/6f45ddbc-01e2-4e16-9a51-d9281ca349b2)
