@@ -27,14 +27,5 @@
 ![FK859](https://github.com/user-attachments/assets/a74bba4a-1511-4456-9bc7-3bdf68902178)
 ![Zeppelin innen](https://github.com/user-attachments/assets/04de9128-a14e-4b44-acdc-8c4537d6cbbe)
 
-
-
-
-
 ![PXL_20260329_102009798](https://github.com/user-attachments/assets/6f45ddbc-01e2-4e16-9a51-d9281ca349b2)
 
-<img width="1752" height="1319" alt="PXL_20260424_160354916" src="https://github.com/user-attachments/assets/9ae0faa8-dd02-4c62-80e1-ee534e0a9aea" />
-
-<img width="1752" height="1319" alt="PXL_20260424_160414405 MP" src="https://github.com/user-attachments/assets/8f87904d-d247-4852-a3c1-0be34c1ea93f" />
-<img width="1752" height="1319" alt="PXL_20260424_160506450" src="https://github.com/user-attachments/assets/f3617caf-83ac-4d70-a2df-cd820022a332" />
-<img width="1752" height="1319" alt="PXL_20260424_160516034" src="https://github.com/user-attachments/assets/a5442346-a5ee-4e3b-b9fe-b4f870696c2f" />
