@@ -4,3 +4,11 @@ Bediengerät
 ![Bediengeräte](https://github.com/user-attachments/assets/654b3ac8-c14d-4f6a-839b-694f70d2bfbd)
 Bediengeräte
 
+![USB Front Adapter](https://github.com/user-attachments/assets/e4569959-6208-428e-b1ed-f433f9e27cd0)
+USB Front Adapter
+![USB Front Adapter bedrahtet](https://github.com/user-attachments/assets/5e82b331-5980-4745-b71c-1f14d57ab922)
+USB Front Adapter bedrahtet
+
+![USB Front Adapter bedrahtet, fertig aufgebaut](https://github.com/user-attachments/assets/b5c6c46e-afab-4612-a04d-0bb53ce2c2a1)
+![USB Front Adapter bedrahtet, fertig aufgebaut](https://github.com/user-attachments/assets/8add671f-1e1e-4e51-a146-b063c87cfd62)
+USB Front Adapter bedrahtet, fertig aufgebaut
