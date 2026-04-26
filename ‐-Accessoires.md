@@ -1,3 +1,5 @@
+![s-l1600](https://github.com/user-attachments/assets/d4aed802-1e4f-467a-819f-956da4c5bb18)
+
 
 
 ![Bediengeräte](https://github.com/user-attachments/assets/654b3ac8-c14d-4f6a-839b-694f70d2bfbd)
