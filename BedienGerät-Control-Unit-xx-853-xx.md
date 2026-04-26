@@ -13,8 +13,10 @@ USB Front Adapter bedrahtet
 ![USB Front Adapter bedrahtet, fertig aufgebaut](https://github.com/user-attachments/assets/8add671f-1e1e-4e51-a146-b063c87cfd62)
 USB Front Adapter bedrahtet, fertig aufgebaut
 ![](https://github.com/user-attachments/assets/05b3b666-80eb-40db-8690-9d8d8d8a207c)
-<img width="1699" height="1279" alt="PXL_20251130_
-<img width="1699" height="1279" alt="PXL_20251130_110917915" src="https://github.com/user-attachments/assets/b5dab103-66d5-4f08-9da3-83e72f22a2d4" />
-110856427" src="https://github.com/user-attachments/assets/b957e35c-610d-4a1c-a513-6fd94ab805e1" />
 
-<img width="1699" height="1279" alt="PXL_20251130_110850674" src="https://github.com/user-attachments/assets/ab5d79e8-8097-4e00-8348-585f11efeb6e" />
+![](https://github.com/user-attachments/assets/b5dab103-66d5-4f08-9da3-83e72f22a2d4)
+
+![](https://github.com/user-attachments/assets/b957e35c-610d-4a1c-a513-6fd94ab805e1)
+
+
+![](https://github.com/user-attachments/assets/ab5d79e8-8097-4e00-8348-585f11efeb6e)
