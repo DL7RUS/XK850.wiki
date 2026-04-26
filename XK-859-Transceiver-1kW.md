@@ -9,8 +9,7 @@
 
 ![PXL_20260124_124240007 MP](https://github.com/user-attachments/assets/2d8bdc1b-2784-4a7c-801b-341010b44357)
 6-697a-46b8-bec9-02e736f70544)
-![PXL_20250625_144300053](https://github.com/user-attachments/assets/fce250d9-53ea-4393-8db9-b49aaed7636d)
-![PXL_20250625_144246663](https://github.com/user-attachments/assets/6c3065c3-47ef-4f62-907d-10ded286e6ab)
+
 
 ![PXL_20250220_105323962](https://github.com/user-attachments/assets/93b9b163-6895-46dd-8e05-0438a4ee8822)
 
