@@ -6,8 +6,6 @@
 
 
 
-![s-l1600](https://github.com/user-attachments/assets/d4aed802-1e4f-467a-819f-956da4c5bb18)
-
 
 ![PXL_20260124_124240007 MP](https://github.com/user-attachments/assets/2d8bdc1b-2784-4a7c-801b-341010b44357)
 6-697a-46b8-bec9-02e736f70544)
