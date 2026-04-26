@@ -2,8 +2,6 @@
 
 
 
-![Bediengeräte](https://github.com/user-attachments/assets/654b3ac8-c14d-4f6a-839b-694f70d2bfbd)
-Bediengeräte
 
 ![3](https://github.com/user-attachments/assets/5fc36d9a-e62c-4a21-81ce-e49c32bf65c7)
 ATU Stecker
@@ -30,14 +28,6 @@ Extender in der Praxis Bediengerät
 ![Extender](https://github.com/user-attachments/assets/3c8288d6-1885-4e9d-87d5-55da5cd76bf1)
 Extender in der Praxis Receiver/Exiter
 
-![USB Front Adapter](https://github.com/user-attachments/assets/e4569959-6208-428e-b1ed-f433f9e27cd0)
-USB Front Adapter
-![USB Front Adapter bedrahtet](https://github.com/user-attachments/assets/5e82b331-5980-4745-b71c-1f14d57ab922)
-USB Front Adapter bedrahtet
-
-![USB Front Adapter bedrahtet, fertig aufgebaut](https://github.com/user-attachments/assets/b5c6c46e-afab-4612-a04d-0bb53ce2c2a1)
-![USB Front Adapter bedrahtet, fertig aufgebaut](https://github.com/user-attachments/assets/8add671f-1e1e-4e51-a146-b063c87cfd62)
-USB Front Adapter bedrahtet, fertig aufgebaut
 
 ![filter 3](https://github.com/user-attachments/assets/ba9f9cb9-9752-4140-9007-e58ae21f2b02)
 ![filter 2](https://github.com/user-attachments/assets/7358ed39-13c5-4c05-9e8c-6fc47eb962f6)
