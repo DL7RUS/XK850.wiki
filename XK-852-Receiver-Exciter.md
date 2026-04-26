@@ -1,6 +1,4 @@
 
-![PXL_20251019_112404615](https://github.com/user-attachments/assets/7de1c0f5-3896-4b11-b90d-9802eb8a383f)
-Bediengerät
 
 
 ![PXL_20250921_131026759](https://github.com/user-attachments/assets/c5fef826-b49d-49e9-8897-185d9f4ce2bf)
