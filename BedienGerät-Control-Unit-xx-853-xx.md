@@ -15,7 +15,7 @@ USB Front Adapter bedrahtet, fertig aufgebaut
 ![](https://github.com/user-attachments/assets/05b3b666-80eb-40db-8690-9d8d8d8a207c)
 
 ![](https://github.com/user-attachments/assets/b5dab103-66d5-4f08-9da3-83e72f22a2d4)
-![](https://github.com/user-attachments/assets/381debc4-0258-434c-a95c-6ddc17632bc3)
+
 
 
 
@@ -23,6 +23,11 @@ USB Front Adapter bedrahtet, fertig aufgebaut
 
 
 ![](https://github.com/user-attachments/assets/ab5d79e8-8097-4e00-8348-585f11efeb6e)
+
+____________________________________________________________________________________
+
+USB Control Box
+
 ![](https://github.com/user-attachments/assets/381debc4-0258-434c-a95c-6ddc17632bc3)
 ![](https://github.com/user-attachments/assets/642efe2f-6fee-42a8-8f8d-58d532f75236)
 
