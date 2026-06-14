@@ -17,6 +17,9 @@ außen
 ![a](https://github.com/user-attachments/assets/77e94731-446f-4838-b51e-bd1c90cd1098)
 außen
 
+<img width="850" height="480" alt="Zeppelin auf Anhaenger" src="https://github.com/user-attachments/assets/62a31853-cc38-4ee2-8acb-989845591f24" />
+
+auf Anhaenger
 ![1](https://github.com/user-attachments/assets/c141fc9d-cb60-4058-a440-ddea115d3346)
 
 1
