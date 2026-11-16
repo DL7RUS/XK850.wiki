@@ -6,6 +6,8 @@ Bediengeräte
 
 ![USB Front Adapter](https://github.com/user-attachments/assets/e4569959-6208-428e-b1ed-f433f9e27cd0)
 USB Front Adapter
+<img width="1280" height="964" alt="PXL_20250215_180048527" src="https://github.com/user-attachments/assets/d4bec998-96a7-4b25-b2a8-675c108a5cf9" />
+
 ![USB Front Adapter bedrahtet](https://github.com/user-attachments/assets/5e82b331-5980-4745-b71c-1f14d57ab922)
 USB Front Adapter bedrahtet
 
