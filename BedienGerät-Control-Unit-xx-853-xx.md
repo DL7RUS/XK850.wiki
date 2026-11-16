@@ -19,6 +19,8 @@ USB Front Adapter bedrahtet, fertig aufgebaut
 
 
 
+
+
 ![](https://github.com/user-attachments/assets/b957e35c-610d-4a1c-a513-6fd94ab805e1)
 
 
@@ -34,5 +36,8 @@ USB Control Box
 ![](https://github.com/user-attachments/assets/e508aa57-5ab1-4ee5-987d-58c9703b94b5)
 
 
+
+
+<img width="1280" height="964" alt="PXL_20251130_130903385" src="https://github.com/user-attachments/assets/92ef7885-b726-414d-8cd9-9661f61e5d1b" />
 
 
