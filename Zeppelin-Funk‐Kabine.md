@@ -9,7 +9,6 @@ Außen-/Innenmaße (L x B x H) 2.900/2.760 x 2.050/1.910 x 1.825/1.660 mm, mit H
    sowie Teilen einer Einbauausstattung für Schreibfunkgerät.
 
 
-
 ![a](https://github.com/user-attachments/assets/b031fb2f-8db2-47f3-9183-74be53cb9a38)
 außen
 ![a](https://github.com/user-attachments/assets/48bf4e14-91a6-41de-9f86-126e8a5ef06a)
@@ -17,7 +16,7 @@ außen
 ![a](https://github.com/user-attachments/assets/77e94731-446f-4838-b51e-bd1c90cd1098)
 außen
 
-<img width="850" height="480" alt="Zeppelin auf Anhaenger" src="https://github.com/user-attachments/assets/62a31853-cc38-4ee2-8acb-989845591f24" />
+![](https://github.com/user-attachments/assets/62a31853-cc38-4ee2-8acb-989845591f24)
 
 <img width="1752" height="1319" alt="PXL_20260930_095129903-EDIT" src="https://github.com/user-attachments/assets/ea9ae807-6d16-4158-b5f3-2eb252922ec5" />
 
