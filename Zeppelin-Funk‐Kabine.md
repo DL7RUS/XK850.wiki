@@ -16,9 +16,9 @@ außen
 ![a](https://github.com/user-attachments/assets/77e94731-446f-4838-b51e-bd1c90cd1098)
 außen
 
-![](https://github.com/user-attachments/assets/62a31853-cc38-4ee2-8acb-989845591f24)
+![a](https://github.com/user-attachments/assets/62a31853-cc38-4ee2-8acb-989845591f24)
 
-<img width="1752" height="1319" alt="PXL_20260930_095129903-EDIT" src="https://github.com/user-attachments/assets/ea9ae807-6d16-4158-b5f3-2eb252922ec5" />
+![](https://github.com/user-attachments/assets/ea9ae807-6d16-4158-b5f3-2eb252922ec5)
 
 <img width="1752" height="1319" alt="PXL_20260930_095129903-EDIT" src="https://github.com/user-attachments/assets/ea9ae807-6d16-4158-b5f3-2eb252922ec5" />
 
