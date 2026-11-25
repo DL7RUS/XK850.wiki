@@ -21,6 +21,7 @@ außen
 
 <img width="1752" height="1319" alt="PXL_20260930_095129903-EDIT" src="https://github.com/user-attachments/assets/ea9ae807-6d16-4158-b5f3-2eb252922ec5" />
 
+<img width="1752" height="1319" alt="PXL_20260930_095129903-EDIT" src="https://github.com/user-attachments/assets/ea9ae807-6d16-4158-b5f3-2eb252922ec5" />
 
 auf Anhaenger
 ![1](https://github.com/user-attachments/assets/c141fc9d-cb60-4058-a440-ddea115d3346)
