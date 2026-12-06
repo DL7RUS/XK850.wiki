@@ -14,10 +14,12 @@ __________________________________________________________________
 ![PXL_20250921_131026759](https://github.com/user-attachments/assets/c5fef826-b49d-49e9-8897-185d9f4ce2bf)
 
 Synthesizer
+________________________________________________________________
 
 ![PXL_20250920_150719854](https://github.com/user-attachments/assets/d4892329-0caa-48b9-98eb-32e411a2ffb1)
 
 Sende- Empfangszug
+____________________________________________________________________
 
 
 
@@ -25,8 +27,22 @@ _________________________________________________________________
 
 ![PXL_20250921_145150482](https://github.com/user-attachments/assets/057f6de6-7c60-476e-bad8-4fe2e616c23c)
 
-
+Netzteil
 ____________________________________________________________________
+
+![](https://github.com/user-attachments/assets/d6b2a9b9-0577-4d29-8bd5-0a9e0e8fc4ae)
+CPU
+
+![](https://github.com/user-attachments/assets/06ff7126-2aa1-4da9-81f6-960b20e1f0c2)
+CPU
+
+![](https://github.com/user-attachments/assets/e1369f53-841c-4b0d-bf1a-4d3025ea579f)
+CPU
+
+_______________________________________________________________________
+
+
+
 
 ![PXL_20250921_145236382](https://github.com/user-attachments/assets/ca87a6f6-3961-4c0e-97dd-fb15b098f5c6)
 
